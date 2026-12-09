@@ -1,0 +1,4 @@
+type vendor_sysfs_touchscreen, fs_type, sysfs_type;
+
+rw_dir_file(hal_power_default, vendor_sysfs_touchscreen)
+rw_dir_file(hal_power_default, vendor_latency_device)
