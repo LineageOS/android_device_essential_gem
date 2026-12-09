@@ -1,0 +1,7 @@
+type vendor_vl53l1, domain;
+type vendor_vl53l1_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(vendor_hvdcp)
+
+rw_dir_file(hal_sensors_default, vendor_sysfs_vl53l1)
+rw_dir_file(netlink_socket, vendor_sysfs_vl53l1)

@@ -1,0 +1,5 @@
+# ToF Sensor
+type vendor_sysfs_vl53l1, fs_type, sysfs_type;
+
+# Touchscreen
+type vendor_sysfs_touchscreen, sysfs_type, fs_type;

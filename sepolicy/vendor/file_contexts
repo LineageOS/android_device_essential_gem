@@ -1,0 +1,2 @@
+# ToF Sensor
+/(vendor|system/vendor)/bin/vl53l1_daemon_main    u:object_r:vendor_vl53l1_exec:s0
