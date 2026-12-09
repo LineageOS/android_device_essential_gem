@@ -1,0 +1,4 @@
+r_dir_file(hal_camera_default, input_device)
+rw_dir_file(hal_camera_default, vendor_sysfs_vl53l1)
+
+allow hal_camera_default input_device:chr_file r_file_perms;
