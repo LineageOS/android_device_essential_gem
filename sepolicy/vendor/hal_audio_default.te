@@ -1,0 +1,4 @@
+get_prop(hal_audio_default, audio_prop)
+
+# Thermal zones are looked up under /sys/devices/virtual
+allow hal_audio_default sysfs:dir r_dir_perms;
