@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aca81244_4f8a4dc2",
+        "filename": "sepolicy/vendor/genfs_contexts",
+        "patchSetId": 13
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 32253
+      },
+      "writtenOn": "2026-12-10T13:26:04Z",
+      "side": 1,
+      "message": "perhaps this could be removed, needs some testing",
+      "revId": "e8358b7aa194e505dcc2aca0446a6d7798604f45",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96a61a45_84a03551",
+        "filename": "sepolicy/vendor/genfs_contexts",
+        "patchSetId": 13
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 32253
+      },
+      "writtenOn": "2026-12-10T13:26:04Z",
+      "side": 1,
+      "message": "could be moved on qcom/sepolicy_vndr/legacy/*/msmsteppe",
+      "revId": "e8358b7aa194e505dcc2aca0446a6d7798604f45",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23961ab9_42e65b03",
+        "filename": "sepolicy/vendor/genfs_contexts",
+        "patchSetId": 13
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 32253
+      },
+      "writtenOn": "2026-12-10T13:26:04Z",
+      "side": 1,
+      "message": "most of those could be moved on qcom/sepolicy_vndr/legacy/*/msmsteppe",
+      "revId": "e8358b7aa194e505dcc2aca0446a6d7798604f45",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
